@@ -1,0 +1,42 @@
+
+# Update Customer Profile Global Fund Transfer Response
+
+Represents the response returned after updating a customer profile for global fund transfer operations.
+Contains the unique customer token for future actions and the status of the profile update.
+Inherits standard response metadata from Gd.Bos.DataTransfer.Response.ResponseBase.
+
+## Structure
+
+`UpdateCustomerProfileGlobalFundTransferResponse`
+
+## Fields
+
+| Name | Type | Tags | Description |
+|  --- | --- | --- | --- |
+| `CustomerToken` | `string` | Optional | Unique token identifying the customer profile.<br>Used for subsequent operations such as linking cards or banks. |
+| `Status` | `string` | Optional | The status of the customer profile after the update (e.g., Pending, Active, Suspended). |
+| `ResponseDetails` | [`List<ResponseDetail>`](../../doc/models/response-detail.md) | Optional | Required: A list of response details providing status codes, descriptions, and additional information about the result of the operation. |
+
+## Example (as JSON)
+
+```json
+{
+  "customerToken": "customerToken6",
+  "status": "status0",
+  "responseDetails": [
+    {
+      "code": 38,
+      "subCode": 96,
+      "description": "description0",
+      "url": "url4"
+    },
+    {
+      "code": 38,
+      "subCode": 96,
+      "description": "description0",
+      "url": "url4"
+    }
+  ]
+}
+```
+
